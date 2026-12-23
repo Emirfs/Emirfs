@@ -27,7 +27,8 @@ class AttributionTest(unittest.TestCase):
         self.assertEqual(dict(groups["anthropic"]["via"]), {"omp": 1000, "claude": 1000})
         self.assertEqual(groups["openai"]["tokens"], 1000)
         svg = usage.render(rows, end)
-        self.assertIn("via Oh My Pi, Claude Code", svg)
+        self.assertEqual(usage.flows(rows), {("omp", "anthropic"): 1000, ("omp", "openai"): 1000,
+                                             ("claude", "anthropic"): 1000})
         self.assertIn("66.7% · $4", svg)
 
 
