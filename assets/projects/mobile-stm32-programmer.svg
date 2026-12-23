@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="A phone sends firmware through an ST-LINK into an STM32, filling its flash page by page">
+<style>
+.u{stroke-dasharray:10 18;animation:u .5s linear infinite}@keyframes u{to{stroke-dashoffset:-28}}
+.f{transform-box:fill-box;transform-origin:0 50%;animation:f 8s linear infinite}@keyframes f{0%,8%{transform:scaleX(0)}82%,100%{transform:scaleX(1)}}
+.v{animation:v 8s steps(1) infinite}@keyframes v{0%{opacity:0}84%,98%{opacity:1}100%{opacity:0}}.e{opacity:0;animation:e 8s steps(1) infinite}@keyframes e{0%{opacity:1}84%,98%{opacity:0}100%{opacity:1}}
+.b{animation:b .3s steps(2,jump-none) infinite}@keyframes b{to{opacity:.2}}
+@keyframes c0{0%,8%{fill:#22303C}9%{fill:#fff}12%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c1{0%,10%{fill:#22303C}11%{fill:#fff}14%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c2{0%,12%{fill:#22303C}13%{fill:#fff}16%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c3{0%,14%{fill:#22303C}15%{fill:#fff}18%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c4{0%,16%{fill:#22303C}17%{fill:#fff}20%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c5{0%,18%{fill:#22303C}19%{fill:#fff}22%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c6{0%,20%{fill:#22303C}21%{fill:#fff}24%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c7{0%,22%{fill:#22303C}23%{fill:#fff}26%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c8{0%,24%{fill:#22303C}25%{fill:#fff}28%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c9{0%,26%{fill:#22303C}27%{fill:#fff}30%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c10{0%,28%{fill:#22303C}29%{fill:#fff}32%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c11{0%,30%{fill:#22303C}31%{fill:#fff}34%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c12{0%,32%{fill:#22303C}33%{fill:#fff}36%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c13{0%,34%{fill:#22303C}35%{fill:#fff}38%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c14{0%,36%{fill:#22303C}37%{fill:#fff}40%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c15{0%,38%{fill:#22303C}39%{fill:#fff}42%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c16{0%,40%{fill:#22303C}41%{fill:#fff}44%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c17{0%,42%{fill:#22303C}43%{fill:#fff}46%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c18{0%,44%{fill:#22303C}45%{fill:#fff}48%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c19{0%,46%{fill:#22303C}47%{fill:#fff}50%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c20{0%,48%{fill:#22303C}49%{fill:#fff}52%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c21{0%,50%{fill:#22303C}51%{fill:#fff}54%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c22{0%,52%{fill:#22303C}53%{fill:#fff}56%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c23{0%,54%{fill:#22303C}55%{fill:#fff}58%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c24{0%,56%{fill:#22303C}57%{fill:#fff}60%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c25{0%,58%{fill:#22303C}59%{fill:#fff}62%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c26{0%,60%{fill:#22303C}61%{fill:#fff}64%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c27{0%,62%{fill:#22303C}63%{fill:#fff}66%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c28{0%,64%{fill:#22303C}65%{fill:#fff}68%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c29{0%,66%{fill:#22303C}67%{fill:#fff}70%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c30{0%,68%{fill:#22303C}69%{fill:#fff}72%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c31{0%,70%{fill:#22303C}71%{fill:#fff}74%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c32{0%,72%{fill:#22303C}73%{fill:#fff}76%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c33{0%,74%{fill:#22303C}75%{fill:#fff}78%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c34{0%,76%{fill:#22303C}77%{fill:#fff}80%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@keyframes c35{0%,78%{fill:#22303C}79%{fill:#fff}82%,96%{fill:#4ADE80}100%{fill:#22303C}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="card"><rect width="800" height="450" rx="18"/></clipPath>
+<g clip-path="url(#card)">
+<rect width="800" height="450" fill="#0A3652"/>
+<rect x="44" y="52" width="186" height="346" rx="26" fill="#04131F" stroke="#3E6C8E" stroke-width="3"/><rect x="56" y="66" width="162" height="318" rx="15" fill="#EAF3FA"/><rect x="56" y="66" width="162" height="56" rx="15" fill="#0B63A5"/><rect x="56" y="100" width="162" height="22" fill="#0B63A5"/>
+<text x="137" y="103" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">STM32</text><rect x="74" y="144" width="126" height="12" rx="6" fill="#B7C9D8"/><rect x="74" y="168" width="92" height="12" rx="6" fill="#B7C9D8"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle"><text class="e" x="137" y="238" fill="#0B63A5">Flashing</text><text class="v" x="137" y="238" fill="#15803D">Verified</text></g>
+<rect x="74" y="258" width="126" height="18" rx="9" fill="#C9D8E4"/><rect x="74" y="258" width="126" height="18" rx="9" fill="#0B63A5" class="f"/><rect x="74" y="312" width="126" height="46" rx="12" fill="#0B63A5"/><path d="M130 322l18 13-18 13z" fill="#fff"/>
+<path d="M230 222H300" stroke="#0A2233" stroke-width="16"/><path class="u" d="M230 222H300" stroke="#7DD3FC" stroke-width="6"/>
+<rect x="300" y="176" width="152" height="94" rx="14" fill="#E8EDF2"/><rect x="286" y="204" width="16" height="36" rx="3" fill="#9FB0BE"/><text x="370" y="231" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#0B63A5">ST-LINK</text><circle class="b" cx="434" cy="192" r="6" fill="#EF4444"/>
+<g stroke-width="5" fill="none"><path d="M452 190H500" stroke="#EF4444"/><path d="M452 212H500" stroke="#FACC15"/><path d="M452 234H500" stroke="#22D3EE"/><path d="M452 256H500" stroke="#64748B"/></g>
+<g stroke="#B9C4CE" stroke-width="12"><path d="M556 104v-22M556 346v22M524 136h-22M766 136h22"/><path d="M586 104v-22M586 346v22M524 166h-22M766 166h22"/><path d="M616 104v-22M616 346v22M524 196h-22M766 196h22"/><path d="M646 104v-22M646 346v22M524 226h-22M766 226h22"/><path d="M676 104v-22M676 346v22M524 256h-22M766 256h22"/><path d="M706 104v-22M706 346v22M524 286h-22M766 286h22"/><path d="M736 104v-22M736 346v22M524 316h-22M766 316h22"/></g><rect x="516" y="96" width="258" height="258" rx="12" fill="#10171E"/><circle cx="538" cy="118" r="7" fill="#33414D"/><rect x="561" y="141" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c0 8s linear infinite"/><rect x="589" y="141" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c1 8s linear infinite"/><rect x="617" y="141" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c2 8s linear infinite"/><rect x="645" y="141" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c3 8s linear infinite"/><rect x="673" y="141" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c4 8s linear infinite"/><rect x="701" y="141" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c5 8s linear infinite"/><rect x="561" y="169" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c6 8s linear infinite"/><rect x="589" y="169" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c7 8s linear infinite"/><rect x="617" y="169" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c8 8s linear infinite"/><rect x="645" y="169" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c9 8s linear infinite"/><rect x="673" y="169" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c10 8s linear infinite"/><rect x="701" y="169" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c11 8s linear infinite"/><rect x="561" y="197" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c12 8s linear infinite"/><rect x="589" y="197" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c13 8s linear infinite"/><rect x="617" y="197" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c14 8s linear infinite"/><rect x="645" y="197" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c15 8s linear infinite"/><rect x="673" y="197" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c16 8s linear infinite"/><rect x="701" y="197" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c17 8s linear infinite"/><rect x="561" y="225" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c18 8s linear infinite"/><rect x="589" y="225" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c19 8s linear infinite"/><rect x="617" y="225" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c20 8s linear infinite"/><rect x="645" y="225" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c21 8s linear infinite"/><rect x="673" y="225" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c22 8s linear infinite"/><rect x="701" y="225" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c23 8s linear infinite"/><rect x="561" y="253" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c24 8s linear infinite"/><rect x="589" y="253" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c25 8s linear infinite"/><rect x="617" y="253" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c26 8s linear infinite"/><rect x="645" y="253" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c27 8s linear infinite"/><rect x="673" y="253" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c28 8s linear infinite"/><rect x="701" y="253" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c29 8s linear infinite"/><rect x="561" y="281" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c30 8s linear infinite"/><rect x="589" y="281" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c31 8s linear infinite"/><rect x="617" y="281" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c32 8s linear infinite"/><rect x="645" y="281" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c33 8s linear infinite"/><rect x="673" y="281" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c34 8s linear infinite"/><rect x="701" y="281" width="22" height="22" rx="3" fill="#4ADE80" style="animation:c35 8s linear infinite"/>
+<text x="645" y="336" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="21" fill="#90A3B3">FLASH</text>
+</g>
+</svg>

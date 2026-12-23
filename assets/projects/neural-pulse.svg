@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Neural Pulse: a heartbeat line above a ticker of AI news sources">
+<style>
+.c{stroke-dasharray:22 100;animation:c 3.2s linear infinite}@keyframes c{from{stroke-dashoffset:22}to{stroke-dashoffset:-100}}
+.t{animation:t 22s linear infinite}@keyframes t{to{transform:translateX(-1300px)}}
+.h{transform-box:fill-box;transform-origin:50% 50%;animation:h 1.07s ease-out infinite}@keyframes h{0%{transform:scale(1.5)}60%,100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="card"><rect width="800" height="450" rx="18"/></clipPath>
+<g clip-path="url(#card)">
+<rect width="800" height="450" fill="#16171D"/>
+<rect width="12" height="450" fill="#D2452B"/><circle class="h" cx="72" cy="112" r="13" fill="#E05638"/>
+<text x="104" y="134" font-family="Georgia,Cambria,serif" font-size="64" font-weight="900" letter-spacing="3" fill="#F9FAFB">NEURAL <tspan fill="#E05638">PULSE</tspan></text>
+<path d="M-20 270h70l14-16 14 16h26l12 14 20-104 24 158 18-68h22l16-24 18 24h46h70l14-16 14 16h26l12 14 20-104 24 158 18-68h22l16-24 18 24h46h70l14-16 14 16h26l12 14 20-104 24 158 18-68h22l16-24 18 24h46" fill="none" stroke="#3A2A2A" stroke-width="5" stroke-linejoin="round"/><path class="c" pathLength="100" d="M-20 270h70l14-16 14 16h26l12 14 20-104 24 158 18-68h22l16-24 18 24h46h70l14-16 14 16h26l12 14 20-104 24 158 18-68h22l16-24 18 24h46h70l14-16 14 16h26l12 14 20-104 24 158 18-68h22l16-24 18 24h46" fill="none" stroke="#FF6A47" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="12" y="372" width="788" height="78" fill="#22242C"/><g class="t" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#C3C8D2" xml:space="preserve"><text x="40" y="420" textLength="1300" lengthAdjust="spacingAndGlyphs">Anthropic  •  OpenAI  •  Google DeepMind  •  arXiv  •  Hugging Face  •  NVIDIA  •  </text><text x="1340" y="420" textLength="1300" lengthAdjust="spacingAndGlyphs">Anthropic  •  OpenAI  •  Google DeepMind  •  arXiv  •  Hugging Face  •  NVIDIA  •  </text></g>
+</g>
+</svg>

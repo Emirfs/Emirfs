@@ -1,113 +1,126 @@
 <div align="center">
 
+<a href="https://github.com/Emirfs/hermes-face">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-dark.svg" alt="Emir Furkan Sarı — AI Agent Systems, Embedded AI, Firmware & Hardware" width="100%" />
+  <img src="assets/header-dark.svg" alt="Emir Furkan Sarı: AI agents, embedded AI, firmware and PCB design, wired to an OLED display with an animated face" width="100%" />
 </picture>
-
-<br />
+</a>
 
 [Website](https://www.emirfurkansari.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/emirfurkansar%C4%B1/) &nbsp;·&nbsp; [contact@emirfurkansari.com](mailto:contact@emirfurkansari.com)
 
 </div>
 
----
+I build tools for AI agents, and the hardware they end up talking to: STM32 firmware, RF bootloaders, ESP32 gadgets and the boards underneath.
 
-I build **AI agent systems**, **embedded AI**, and **firmware / hardware tools** that run in the real world — from always-on agent workspaces and local model workflows to STM32 flashing, encrypted ESP32 fleets, and open-hardware PCBs.
+The face up there is [hermes-face](https://github.com/Emirfs/hermes-face), my ESP32-S3 desk companion. It reacts to my agent, my music and whether I'm at my desk.
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
 
-### Now Building — [Vidar](https://github.com/Emirfs/Vidar)
-
-> *Says nothing. Finishes everything.* — A personal, always-on AI workspace where coding agents, automations, token budgets, encrypted ESP32 devices, CAD/PCB panes and chat gateways live behind one local service.
-
-<div align="center">
-  <a href="https://github.com/Emirfs/Vidar">
-    <img src="https://raw.githubusercontent.com/Emirfs/Vidar/main/docs/media/vidar-intro.gif" alt="Vidar — Personal AI workspace live preview" width="100%" />
-  </a>
-</div>
-
----
-
-### Selected Projects
+### Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [Vidar](https://github.com/Emirfs/Vidar)
-<sub>`TypeScript` · `Bun` · `Tauri` · `ESP32`</sub>
+<a href="https://github.com/Emirfs/esp32-party-games"><img src="assets/projects/esp32-party-games.svg" alt="Animation: an ESP32 opens its own Wi-Fi, four phones join and flip to secret role cards" width="100%" /></a>
 
-Personal AI workspace: swappable coding agents (Claude Code, `omp`, own harness), Kanban board, token ledger, encrypted MQTT ESP32 devices, SolidCraft CAD & `tscircuit` PCB panes.
+#### [ESP32 Party Games](https://github.com/Emirfs/esp32-party-games)
+<sub>`C++` · `ESP32-S3` · <a href="https://emirfs.github.io/esp32-party-games/">Flash it from your browser</a></sub>
+
+Party games with no app and no internet, on a $5 ESP32. Everyone joins the board's own Wi-Fi and plays in the phone browser.
 
 </td>
 <td width="50%" valign="top">
 
-#### [Neural Pulse (`ai-news-hub`)](https://github.com/Emirfs/ai-news-hub)
-<sub>`Astro` · `Python` · `MCP` · <a href="https://emirfs.github.io/ai-news-hub/">Live</a></sub>
+<a href="https://github.com/Emirfs/tern-plugins"><img src="assets/projects/tern-plugins.svg" alt="Animation: a git graph scrolling by next to a diff" width="100%" /></a>
 
-Zero-cost autonomous AI newsroom monitoring 26 official primary feeds, with a static JSON API, built-in MCP server, and 7-day GitHub star-velocity repo radar.
+#### [tern-plugins](https://github.com/Emirfs/tern-plugins)
+<sub>`Luau` · `Tern` · `omp`</sub>
+
+Plugins for the Tern terminal and the omp coding agent: usage limits across accounts, a git graph, Jira on the TODO board, UI mods.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+
+<a href="https://github.com/Emirfs/ai-news-hub"><img src="assets/projects/neural-pulse.svg" alt="Animation: a heartbeat line above a ticker of AI news sources" width="100%" /></a>
+
+#### [Neural Pulse](https://github.com/Emirfs/ai-news-hub)
+<sub>`Astro` · `Python` · `MCP` · <a href="https://emirfs.github.io/ai-news-hub/">Live site</a></sub>
+
+An AI newsroom that runs itself on GitHub Actions for $0 a month. Follows 26 official feeds and serves a JSON API and an MCP server.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Emirfs/editbay"><img src="assets/projects/editbay.svg" alt="Animation: a comment on the timeline asks for a trim and the clip gets shorter" width="100%" /></a>
 
 #### [editbay](https://github.com/Emirfs/editbay)
-<sub>`TypeScript` · `Bun` · `Canvas` · `Local-first`</sub>
+<sub>`TypeScript` · `Bun` · `Canvas`</sub>
 
-Local, code-drawn video editor: your AI writes the edit as `episode.json`, and you review frames in the browser with time-stamped comments.
-
-</td>
-<td width="50%" valign="top">
-
-#### [ESP Party Box (`esp32-party-games`)](https://github.com/Emirfs/esp32-party-games)
-<sub>`C++` · `ESP32-S3` · `ESP-IDF` · `EN / TR`</sub>
-
-Offline party games running directly on an ESP32-S3 Wi-Fi access point — phones join and play in the browser with zero app installs or internet.
+A local video editor where your AI writes the edit as `episode.json` and you review it in the browser with time-stamped comments.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### [yes-i-am-working](https://github.com/Emirfs/yes-i-am-working)
-<sub>`TypeScript` · `React` · `Electron` · `Local CLI`</sub>
+<a href="https://github.com/Emirfs/yes-i-am-working"><img src="assets/projects/yes-i-am-working.svg" alt="Animation: an IDE window wipes away to reveal a desert staircase and a d20 roll" width="100%" /></a>
 
-Discreet desktop narrative game presented as an AI research workbench — an impartial AI game master powered by your local Codex, Claude Code, or Antigravity CLI.
+#### [yes-i-am-working](https://github.com/Emirfs/yes-i-am-working)
+<sub>`TypeScript` · `React` · `Electron`</sub>
+
+Looks like an AI research workbench. It is a text adventure, with your local Codex, Claude Code or Antigravity CLI as game master.
 
 </td>
 <td width="50%" valign="top">
 
-#### [mobile-stm32-programmer](https://github.com/Emirfs/mobile-stm32-programmer)
-<sub>`Kotlin` · `Android` · `STM32` · `SWD / USB OTG`</sub>
+<a href="https://github.com/Emirfs/mobile-stm32-programmer"><img src="assets/projects/mobile-stm32-programmer.svg" alt="Animation: a phone flashes an STM32 page by page through an ST-LINK" width="100%" /></a>
 
-Flash STM32 microcontrollers straight from an Android phone through a directly connected ST-LINK over USB OTG and SWD.
+#### [mobile-stm32-programmer](https://github.com/Emirfs/mobile-stm32-programmer)
+<sub>`Kotlin` · `Android` · `SWD`</sub>
+
+Flash an STM32 from an Android phone. Plug an ST-LINK into the phone over USB OTG; no PC, no BOOT0 jumper.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Emirfs/mnemo"><img src="assets/projects/mnemo.svg" alt="Animation: a pixel clownfish swallows memory notes drifting towards it" width="100%" /></a>
+
+#### [mnemo](https://github.com/Emirfs/mnemo)
+<sub>`Python` · `MCP` · <a href="https://pypi.org/project/mnemofish/">PyPI</a></sub>
+
+Memory for coding agents over a plain Markdown vault. New sessions start with the relevant notes already recalled.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Emirfs/conclave"><img src="assets/projects/conclave.svg" alt="Animation: three AI agents on a canvas pass messages to each other" width="100%" /></a>
+
+#### [conclave](https://github.com/Emirfs/conclave)
+<sub>`Go` · `Wails` · `React Flow`</sub>
+
+Claude Code, Codex and Antigravity as cards on one infinite canvas. Link two cards and they answer or review each other.
 
 </td>
 </tr>
 </table>
 
-<sub>**Also built:** [WID](https://github.com/Emirfs/WID) *(STM32 AI debug agents)* · [hermes-face](https://github.com/Emirfs/hermes-face) *(ESP32-S3 OLED companion)* · [esp32-c6-n4-devkit](https://github.com/Emirfs/esp32-c6-n4-devkit) *(KiCad open hardware)* · [mnemo](https://github.com/Emirfs/mnemo) *(cross-AI Markdown memory)* · [FirmwareUpdate_RF](https://github.com/Emirfs/FirmwareUpdate_RF) *(secure RF OTA)*</sub>
+**Also built:** [WID](https://github.com/Emirfs/WID) *(STM32 debug agents)* · [FirmwareUpdate_RF](https://github.com/Emirfs/FirmwareUpdate_RF) *(firmware updates over RF)* · [esp32-c6-n4-devkit](https://github.com/Emirfs/esp32-c6-n4-devkit) *(KiCad open hardware)* · [opus-5-5-playbook](https://github.com/Emirfs/opus-5-5-playbook) *(agent rules)*
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
 
-### Focus & Stack
+### Tokens Burned
 
-| Domain | Tools & Technologies |
-| :--- | :--- |
-| **AI & Embedded AI** | Autonomous agent harnesses · MCP servers · Edge / on-device AI · Claude Code · Codex · Gemini · Ollama · Local inference |
-| **Embedded & Hardware** | STM32 · ESP32-S3 / C6 · ESP-IDF · C / C++ · VHDL · KiCad PCB · SWD / ST-LINK · RF OTA · MQTT (AES-256-GCM) |
-
----
-
-### AI Usage
-
-Recorded token usage across local agent harnesses, automatically refreshed every 3 hours from [Tokscale](https://tokscale.ai/u/Emirfs).
+Which agent sent what to which model. Refreshes itself every 3 hours from [Tokscale](https://tokscale.ai/u/Emirfs).
 
 <div align="center">
-  <img src="assets/ai-usage.svg" alt="Recorded AI token usage by model vendor from Tokscale" width="100%" />
+  <img src="assets/ai-usage.svg" alt="Total AI tokens, flowing from coding agents to model vendors, with weekly usage" width="100%" />
 </div>
 
 <details>
@@ -118,3 +131,13 @@ Recorded token usage across local agent harnesses, automatically refreshed every
 - The card is re-rendered on schedule via `.github/workflows/ai-usage.yml`.
 
 </details>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+### Stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Agents** | Claude Code · Codex · Gemini · Ollama · MCP servers · agent harnesses · on-device AI |
+| **Hardware** | STM32 · ESP32-S3 / C6 · ESP-IDF · SWD / ST-LINK · RF OTA · MQTT · KiCad · VHDL |
+| **Languages** | C / C++ · TypeScript · Python · Kotlin · Go · Luau |
