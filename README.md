@@ -115,6 +115,16 @@ Claude Code, Codex and Antigravity as cards on one infinite canvas. Link two car
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
+### Stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Agents** | Claude Code · Codex · Gemini · Ollama · MCP servers · agent harnesses · on-device AI |
+| **Hardware** | STM32 · ESP32-S3 / C6 · ESP-IDF · SWD / ST-LINK · RF OTA · MQTT · KiCad · VHDL |
+| **Languages** | C / C++ · TypeScript · Python · Kotlin · Go · Luau |
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
 ### Tokens Burned
 
 Which agent sent what to which model. Refreshes itself every 3 hours from [Tokscale](https://tokscale.ai/u/Emirfs).
@@ -131,13 +141,3 @@ Which agent sent what to which model. Refreshes itself every 3 hours from [Toksc
 - The card is re-rendered on schedule via `.github/workflows/ai-usage.yml`.
 
 </details>
-
-<img src="assets/divider.svg" alt="" width="100%" />
-
-### Stack
-
-| Area | Tools |
-| :--- | :--- |
-| **Agents** | Claude Code · Codex · Gemini · Ollama · MCP servers · agent harnesses · on-device AI |
-| **Hardware** | STM32 · ESP32-S3 / C6 · ESP-IDF · SWD / ST-LINK · RF OTA · MQTT · KiCad · VHDL |
-| **Languages** | C / C++ · TypeScript · Python · Kotlin · Go · Luau |
